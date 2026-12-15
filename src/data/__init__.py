@@ -1,0 +1,1 @@
+"""Metric Random data components."""
